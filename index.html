@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Western Travels LK | Discover Sri Lanka, Your Way</title>
+<meta name="description" content="Private tours, day trips and tailor-made Sri Lanka holidays. Plan your trip and chat with us on WhatsApp.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fbf8f2;--surface:#fff;--text:#1d2a26;--muted:#5d6b66;--brand:#0f6b57;--brand2:#e8a33d;--line:#e5dfd2;--wa:#25d366;--on-brand:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1714;--surface:#17221e;--text:#eef3f0;--muted:#a3b3ac;--brand:#3fb596;--brand2:#f0b556;--line:#26362f;--on-brand:#06201a}}
+:root[data-theme="dark"]{--bg:#0f1714;--surface:#17221e;--text:#eef3f0;--muted:#a3b3ac;--brand:#3fb596;--brand2:#f0b556;--line:#26362f;--on-brand:#06201a}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font:700 1.2rem Georgia,serif;text-decoration:none;color:var(--brand)}
+.logo span{color:var(--brand2)}
+nav{display:flex;gap:18px;font-size:.92rem;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;border:0;background:var(--brand);color:var(--on-brand);font:600 .95rem inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn.wa{background:var(--wa);color:#06361a}
+.btn.ghost{background:transparent;border:1.5px solid currentColor;color:#fff}
+.hero{background:linear-gradient(135deg,#0b4f41 0%,#0f6b57 45%,#e8a33d 130%);color:#fff;padding:72px 0 56px}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);max-width:14ch}
+.hero p{max-width:52ch;font-size:1.1rem;opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 32px}
+.planner{background:var(--surface);color:var(--text);border-radius:16px;padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+label{display:block;font-size:.78rem;font-weight:600;color:var(--muted);margin-bottom:4px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}
+section{padding:60px 0}
+.eyebrow{color:var(--brand2);font-weight:700;letter-spacing:.08em;font-size:.8rem;text-transform:uppercase}
+.sub{color:var(--muted);max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{height:130px;display:grid;place-items:center;font-size:3rem}
+.card .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.15rem;margin:0}
+.meta{font-size:.85rem;color:var(--muted)}
+.price{font-weight:700;color:var(--brand)}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;gap:8px}
+.card .btn{padding:8px 16px;font-size:.85rem}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.dest{border-radius:16px;padding:22px;color:#fff;min-height:130px;display:flex;flex-direction:column;justify-content:flex-end}
+.dest h3{margin:0;font-size:1.25rem}
+.dest span{opacity:.9;font-size:.88rem}
+.feat{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.feat b{display:block;margin:6px 0 2px}
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:32px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}.hero{padding-top:44px}}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form>div,form .two>div{margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:6px;margin:0;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:.85rem;color:var(--text);cursor:pointer}
+.chips input{width:auto;margin:0}
+footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3);text-decoration:none}
+.fab svg{width:32px;height:32px;fill:#fff}
+#note{font-size:.85rem;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top">Western<span>Travels</span> LK</a>
+<nav><a href="#packages">Packages</a><a href="#daytours">Day Tours</a><a href="#places">Destinations</a><a href="#why">Why Us</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="eyebrow" style="color:#ffd88a">Sri Lanka travel specialists</div>
+<h1>Discover Sri Lanka, Your Way</h1>
+<p>Private tours, handpicked stays and tailor-made holidays. Tell us what you want and we reply on WhatsApp.</p>
+<div class="cta"><a class="btn wa" data-wa="Hi! I'd like to plan a trip to Sri Lanka." href="#">Chat on WhatsApp</a><a class="btn ghost" href="#packages">View packages</a></div>
+<form class="planner" id="quick">
+<div><label for="q-dest">Destination</label><select id="q-dest"><option>Anywhere in Sri Lanka</option><option>Sigiriya</option><option>Kandy</option><option>Ella</option><option>Nuwara Eliya</option><option>Yala</option><option>Mirissa</option><option>Galle</option></select></div>
+<div><label for="q-type">Tour type</label><select id="q-type"><option>Cultural</option><option>Wildlife</option><option>Beach & Wellness</option><option>Adventure</option><option>Honeymoon</option></select></div>
+<div><label for="q-date">Travel date</label><input id="q-date" type="date"></div>
+<div><label for="q-guests">Guests</label><select id="q-guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+<button class="btn wa" type="submit">Send to WhatsApp</button>
+</form>
+</div></div>
+
+<section id="packages"><div class="wrap">
+<div class="eyebrow">Curated packages</div><h2>Popular Sri Lanka tour packages</h2>
+<p class="sub">Itineraries with selected hotels, private transport and well-paced routes. Prices are indicative; we confirm the final quote in writing.</p>
+<div class="grid" id="pk"></div>
+</div></section>
+
+<section id="daytours" class="alt"><div class="wrap">
+<div class="eyebrow">Day tours</div><h2>One-day escapes</h2>
+<div class="grid" id="dt"></div>
+</div></section>
+
+<section id="places"><div class="wrap">
+<div class="eyebrow">Destinations</div><h2>Iconic places across the island</h2>
+<div class="grid" id="ds"></div>
+</div></section>
+
+<section id="why" class="alt"><div class="wrap">
+<div class="eyebrow">Why travel with us</div><h2>Local expertise, clear planning</h2>
+<div class="grid">
+<div class="feat">🚐<b>Private transport</b>Air-conditioned vehicles with chauffeur-guides.</div>
+<div class="feat">🏨<b>Handpicked hotels</b>From boutique villas to luxury resorts.</div>
+<div class="feat">🧭<b>Tailor-made trips</b>Every itinerary adjusted to your pace and interests.</div>
+<div class="feat">💬<b>Fast WhatsApp support</b>Reach us before, during and after your trip.</div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+<div>
+<div class="eyebrow">Contact</div><h2>Start your journey today</h2>
+<p class="sub">Send your wishlist and we will build an itinerary for you. Your enquiry opens in WhatsApp, ready to send.</p>
+<p><a class="btn wa" data-wa="Hi! I have a question about your tours." href="#">Open WhatsApp</a></p>
+<p class="meta">WhatsApp: <span id="numShow"></span><br>Facebook: <a href="https://web.facebook.com/p/Western-Travelslk-61597055156573/" target="_blank" rel="noopener">Western Travels LK</a></p>
+</div>
+<form id="enq">
+<div class="two"><div><label for="f-name">Full name *</label><input id="f-name" required></div><div><label for="f-country">Country *</label><input id="f-country" required></div></div>
+<div class="two"><div><label for="f-start">Travel start</label><input id="f-start" type="date"></div><div><label for="f-nights">Nights</label><input id="f-nights" type="number" min="1" placeholder="7"></div></div>
+<div class="two"><div><label for="f-adults">Adults *</label><input id="f-adults" type="number" min="1" value="2" required></div><div><label for="f-kids">Children</label><input id="f-kids" type="number" min="0" value="0"></div></div>
+<div class="two"><div><label for="f-hotel">Hotel category</label><select id="f-hotel"><option>3-star</option><option>4-star</option><option>5-star / luxury</option><option>Boutique / villa</option><option>Flexible</option></select></div><div><label for="f-budget">Budget (USD, total)</label><select id="f-budget"><option>Under 1,000</option><option>1,000 - 2,500</option><option>2,500 - 5,000</option><option>5,000+</option><option>Flexible</option></select></div></div>
+<div><label>Interests</label><div class="chips" id="f-int">
+<label><input type="checkbox" value="Culture">Culture</label><label><input type="checkbox" value="Wildlife">Wildlife</label><label><input type="checkbox" value="Beaches">Beaches</label><label><input type="checkbox" value="Tea country">Tea country</label><label><input type="checkbox" value="Adventure">Adventure</label><label><input type="checkbox" value="Honeymoon">Honeymoon</label></div></div>
+<div><label for="f-msg">Message</label><textarea id="f-msg" rows="3"></textarea></div>
+<button class="btn wa" type="submit">Send enquiry on WhatsApp</button>
+<div id="note"></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Western Travels LK · Sri Lanka</div></footer>
+
+<a class="fab" data-wa="Hi! I'd like to plan a trip to Sri Lanka." href="#" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg></a>
+
+<script>
+// ====== EDIT THESE TWO LINES ======
+var WA_NUMBER = "94704239490"; // country code + number, digits only (e.g. 94771234567)
+var BRAND = "Western Travels LK";
+// ==================================
+var packages=[
+["Cultural Triangle Explorer","7 days · Sigiriya, Dambulla, Kandy","From $890","🏯","#c97b2f"],
+["Beach & Wellness Retreat","10 days · Mirissa & south coast","From $1,240","🏖️","#1f8a9e"],
+["Wildlife Safari Expedition","6 days · Yala & Udawalawe","From $780","🐘","#4f8a3c"],
+["Hill Country Discovery","7 days · Kandy, Nuwara Eliya, Ella","From $590","🍵","#2f7a5c"],
+["Grand Island Odyssey","14 days · Island-wide","From $2,100","🧭","#6b4fa0"],
+["Honeymoon Escape","8 days · Hills and beaches","From $1,350","💞","#c2456b"]];
+var days=[
+["Sigiriya & Dambulla","Rock fortress climb and cave temple. Full day.","$65/pp","🏯"],
+["Udawalawe Elephant Safari","Early jeep safari through the park. Full day.","$75/pp","🐘"],
+["Tea Country & Ella","Tea factory, Nine Arch Bridge, scenic train. Full day.","$55/pp","🍵"],
+["Whale Watching, Mirissa","Blue whales and dolphins by catamaran. Half day.","$45/pp","🐋"],
+["Kandy City & Temple Tour","Temple of the Tooth, gardens, cultural show. Full day.","$50/pp","🕌"],
+["Surf Day, Arugam Bay","Lessons with instructors, beachfront lunch. Full day.","$60/pp","🏄"]];
+var places=[["Sigiriya","Ancient rock fortress","#c97b2f"],["Kandy","Cultural capital","#8a5a2f"],["Ella","Hills and viewpoints","#2f7a5c"],["Nuwara Eliya","Tea country highlands","#3f8a6a"],["Yala","Leopards and safari","#4f8a3c"],["Mirissa","Whales and sunsets","#1f8a9e"],["Galle Fort","Colonial heritage","#4a6fa0"],["Arugam Bay","Surf and chill","#c2456b"]];
+function wa(t){return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t)}
+function card(t,m,p,e,c,msg){return '<div class="card"><div class="thumb" style="background:'+c+'22">'+e+'</div><div class="body"><h3>'+t+'</h3><div class="meta">'+m+'</div><div class="row"><span class="price">'+p+'</span><a class="btn wa" href="'+wa(msg)+'">Enquire</a></div></div></div>'}
+document.getElementById("pk").innerHTML=packages.map(function(x){return card(x[0],x[1],x[2],x[3],x[4],"Hi! I'm interested in the "+x[0]+" package ("+x[1]+"). Can you share details?")}).join("");
+document.getElementById("dt").innerHTML=days.map(function(x){return card(x[0],x[1],"From "+x[2],x[3],"#e8a33d","Hi! I'd like to book the day tour: "+x[0]+".")}).join("");
+document.getElementById("ds").innerHTML=places.map(function(x){return '<a class="dest" style="background:linear-gradient(160deg,'+x[2]+','+x[2]+'aa);text-decoration:none" href="'+wa("Hi! I'd like to plan a trip including "+x[0]+".")+'"><h3>'+x[0]+'</h3><span>'+x[1]+'</span></a>'}).join("");
+document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.getAttribute("data-wa"))});
+document.getElementById("numShow").textContent=/X/.test(WA_NUMBER)?"(add your number)":"+"+WA_NUMBER;
+document.getElementById("yr").textContent=new Date().getFullYear();
+function bad(){return /X/.test(WA_NUMBER)}
+function warn(){alert("Set your WhatsApp number in WA_NUMBER (bottom of the file) first.")}
+function go(t){if(bad()){warn();return}window.location.href=wa(t)}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='https://wa.me/']");if(a&&bad()){e.preventDefault();warn()}});
+document.getElementById("quick").addEventListener("submit",function(e){e.preventDefault();
+go("Hi "+BRAND+"! Trip enquiry:\nDestination: "+q("q-dest")+"\nTour type: "+q("q-type")+"\nDate: "+(q("q-date")||"flexible")+"\nGuests: "+q("q-guests"))});
+document.getElementById("enq").addEventListener("submit",function(e){e.preventDefault();
+var ints=[].slice.call(document.querySelectorAll("#f-int input:checked")).map(function(i){return i.value}).join(", ")||"-";
+var t="Hi "+BRAND+"! New trip enquiry:\nName: "+q("f-name")+"\nCountry: "+q("f-country")+"\nStart: "+(q("f-start")||"flexible")+"\nNights: "+(q("f-nights")||"-")+"\nAdults: "+q("f-adults")+", Children: "+q("f-kids")+"\nHotel: "+q("f-hotel")+"\nBudget (USD): "+q("f-budget")+"\nInterests: "+ints+"\nMessage: "+(q("f-msg")||"-");
+go(t);document.getElementById("note").textContent="Opening WhatsApp. Press send there to complete your enquiry."});
+function q(id){return document.getElementById(id).value.trim()}
+</script>
+</body>
+</html>
